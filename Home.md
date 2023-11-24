@@ -4,6 +4,7 @@ Welcome to the back-end wiki!
 
 ## Student
 - GET
+-- asd
 - POST
 - PUT
 - DELETE
