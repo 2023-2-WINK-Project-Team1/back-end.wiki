@@ -5,7 +5,7 @@ Welcome to the back-end wiki!
 ## Student
 - GET
 - POST
- * 로그인 하기
+  * 로그인 하기
 - PUT
 - DELETE
 - PATCH
