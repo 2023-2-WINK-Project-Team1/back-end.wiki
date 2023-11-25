@@ -2,6 +2,13 @@ Welcome to the back-end wiki!
 
 # Base URI : Not Allocated
 
+## Test
+* GET
+* POST
+* PUT
+* DELETE
+* PATCH
+
 ## Student
 * GET
 * POST
