@@ -9,6 +9,7 @@ Welcome to the back-end wiki!
   * [테스트 데이터 생성하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
 * PUT
 * DELETE
+  * [테스트 데이터 삭제하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)
 * PATCH
   * [테스트 데이터 수정하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)
 
