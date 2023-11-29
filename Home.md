@@ -16,7 +16,7 @@ Welcome to the back-end wiki!
 ## Student
 
 * GET
-  * [사용자 프로필 조회하기]()
+  * [사용자 프로필 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
 * GET
   * [사용자 알림 조회하기]()
 * POST
