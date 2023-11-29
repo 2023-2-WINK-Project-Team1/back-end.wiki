@@ -15,6 +15,12 @@ Welcome to the back-end wiki!
 
 ## Student
 
+* GET
+  * [사용자 프로필 조회하기]()
+* GET
+  * [사용자 알림 조회하기]()
+* POST
+  * [사용자 알림 설정하기]()
 ## Goods
 
 ## AlertLog
