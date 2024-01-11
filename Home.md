@@ -2,6 +2,27 @@ Welcome to the back-end wiki!
 
 # Base URI : Not Allocated
 
+## Root
+* POST
+  * [회원가입 하기]
+
+## User
+
+* GET
+  * [사용자 프로필 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
+* GET
+  * [사용자 알림 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%95%8C%EB%A6%BC-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
+* POST
+  * [사용자 알림 설정하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%95%8C%EB%A6%BC-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
+
+## Items
+
+## AlertLog
+
+## RentalHistory
+
+
+
 ## Test
 * GET
   * [테스트 데이터 전체 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
@@ -12,17 +33,3 @@ Welcome to the back-end wiki!
   * [테스트 데이터 삭제하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)
 * PATCH
   * [테스트 데이터 수정하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)
-
-## User
-
-* GET
-  * [사용자 프로필 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
-* GET
-  * [사용자 알림 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%95%8C%EB%A6%BC-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
-* POST
-  * [사용자 알림 설정하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%95%8C%EB%A6%BC-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
-## Goods
-
-## AlertLog
-
-## RentalHistory
