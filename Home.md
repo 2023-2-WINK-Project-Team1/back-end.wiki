@@ -18,6 +18,14 @@ Welcome to the back-end wiki!
   * [사용자 알림 설정하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%95%8C%EB%A6%BC-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 
 ## Items
+* GET
+ * [물품 조회하기]()
+* POST
+ * [물품 추가하기]
+* PUT
+ * [물품 수정하기]
+* DELETE
+ * [물품 삭제하기]
 
 ## AlertLog
 [개발중]
