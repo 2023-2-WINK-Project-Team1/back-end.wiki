@@ -16,10 +16,6 @@ Welcome to the back-end wiki!
 
 * GET
   * [사용자 프로필 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
-* GET
-  * [사용자 알림 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%95%8C%EB%A6%BC-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
-* POST
-  * [사용자 알림 설정하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%95%8C%EB%A6%BC-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 
 ## Items
 * GET
@@ -32,9 +28,24 @@ Welcome to the back-end wiki!
   * [물품 삭제하기]()
 
 ## AlertLog
-[개발중]
-## Rental
+* GET
+  * [사용자 알림 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%95%8C%EB%A6%BC-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
+* POST
+  * [사용자 알림 설정하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%95%8C%EB%A6%BC-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 
+## Rental
+* GET
+  * [전체 대여 내역 조회하기]()
+* GET
+  * [사용자 대여 내역 조회하기]()
+* POST
+  * [사용자 대여 신청하기]()
+* DELETE
+  * [사용자 대여 신청 취소하기]()
+* POST
+  * [사용자 대여 신청 승인하기]()
+* POST
+  * [관리자 반납 완료 처리하기]()
 
 
 ## Test
