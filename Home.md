@@ -37,7 +37,7 @@ Welcome to the back-end wiki!
 * GET
   * [전체 대여 내역 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%A0%84%EC%B2%B4-%EB%8C%80%EC%97%AC-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
 * GET
-  * [사용자 대여 내역 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%8C%80%EC%97%AC-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0/_edit)
+  * [사용자 대여 내역 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%8C%80%EC%97%AC-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
 * POST
   * [사용자 대여 신청하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%8C%80%EC%97%AC-%EC%8B%A0%EC%B2%AD%ED%95%98%EA%B8%B0)
 * DELETE
