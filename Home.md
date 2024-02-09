@@ -43,7 +43,7 @@ Welcome to the back-end wiki!
 * DELETE
   * [사용자 대여 신청 취소하기]()
 * POST
-  * [사용자 대여 신청 승인하기]()
+  * [사용자 대여 신청 승인하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%8C%80%EC%97%AC-%EC%8B%A0%EC%B2%AD-%EC%8A%B9%EC%9D%B8%ED%95%98%EA%B8%B0)
 * POST
   * [관리자 반납 완료 처리하기]()
 
