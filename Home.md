@@ -24,7 +24,9 @@ Welcome to the back-end wiki!
 ## Items
 * GET
   * [모든 물품 조회하기]()
+* GET
   * [물품 조회하기]()
+* GET
   * [물품 이미지 조회하기]()
 * POST
   * [물품 추가하기]()
