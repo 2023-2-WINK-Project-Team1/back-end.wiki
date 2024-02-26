@@ -23,10 +23,12 @@ Welcome to the back-end wiki!
 
 ## Items
 * GET
+  * [모든 물품 조회하기]()
   * [물품 조회하기]()
+  * [물품 이미지 조회하기]()
 * POST
   * [물품 추가하기]()
-* PUT
+* PATCH
   * [물품 수정하기]()
 * DELETE
   * [물품 삭제하기]()
