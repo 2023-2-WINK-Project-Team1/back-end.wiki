@@ -31,7 +31,7 @@ Welcome to the back-end wiki!
 * POST
   * [물품 추가하기]()
 * PATCH
-  * [물품 수정하기]()
+  * [물품 수정하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EB%AC%BC%ED%92%88-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)
 * DELETE
   * [물품 삭제하기]()
 
