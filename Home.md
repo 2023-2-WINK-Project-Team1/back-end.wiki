@@ -27,7 +27,7 @@ Welcome to the back-end wiki!
 * GET
   * [물품 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EB%AC%BC%ED%92%88-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
 * GET
-  * [물품 이미지 조회하기]()
+  * [물품 이미지 가져오기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EB%AC%BC%ED%92%88-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
 * POST
   * [물품 추가하기]()
 * PATCH
