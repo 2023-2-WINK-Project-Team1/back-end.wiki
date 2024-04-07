@@ -17,7 +17,7 @@ Welcome to the back-end wiki!
 * GET
   * [사용자 프로필 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
 * GET
-  * [대여자 정보 조회하기 - 관리자]()
+  * [대여자 정보 조회하기 - 관리자](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EB%8C%80%EC%97%AC%EC%9E%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0-%E2%80%90-%EA%B4%80%EB%A6%AC%EC%9E%90)
 * GET
   * [사용자 알림설정 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%95%8C%EB%A6%BC-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
 * POST
