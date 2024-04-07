@@ -68,10 +68,10 @@ Welcome to the back-end wiki!
 
 ## Payment
 * GET
-  * [테스트 데이터 전체 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
+  * [납부자 조회하기 - 관리자]()
+* POST
+  * [납부자 등록하기 - 관리자]()
+* DELETE
+  * [납부자 삭제하기 - 관리자]()
 * GET
-  * [테스트 데이터 전체 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
-* GET
-  * [테스트 데이터 전체 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
-* GET
-  * [테스트 데이터 전체 조회하기](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
+  * [납부자 데이터 CSV로 다운하기 - 관리자](0)
