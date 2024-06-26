@@ -19,7 +19,7 @@
 `None`
 
 # Response
-**Example URL : {{baseURL}}/payment
+**Example URL : {{baseURL}}/payment/csv
 > Success : 200
 ```
 "CSV 파일 다운"
