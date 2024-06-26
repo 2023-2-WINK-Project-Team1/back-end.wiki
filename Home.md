@@ -72,4 +72,4 @@ Welcome to the back-end wiki!
 * POST
   * [납부자 등록하기 - 관리자](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EB%82%A9%EB%B6%80%EC%9E%90-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0-%E2%80%90-%EA%B4%80%EB%A6%AC%EC%9E%90)
 * GET
-  * [납부자 데이터 CSV로 다운하기 - 관리자]()
+  * [납부자 데이터 CSV로 다운하기 - 관리자](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EB%82%A9%EB%B6%80%EC%9E%90-%EB%8D%B0%EC%9D%B4%ED%84%B0-CSV%EB%A1%9C-%EB%8B%A4%EC%9A%B4%ED%95%98%EA%B8%B0-%E2%80%90-%EA%B4%80%EB%A6%AC%EC%9E%90)
