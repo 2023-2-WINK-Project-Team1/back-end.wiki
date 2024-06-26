@@ -71,7 +71,5 @@ Welcome to the back-end wiki!
   * [납부자 조회하기 - 관리자](https://github.com/2023-2-WINK-Project-Team1/back-end/wiki/%EB%82%A9%EB%B6%80%EC%9E%90-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0-%E2%80%90-%EA%B4%80%EB%A6%AC%EC%9E%90)
 * POST
   * [납부자 등록하기 - 관리자]()
-* DELETE
-  * [납부자 삭제하기 - 관리자]()
 * GET
-  * [납부자 데이터 CSV로 다운하기 - 관리자](0)
+  * [납부자 데이터 CSV로 다운하기 - 관리자]()
